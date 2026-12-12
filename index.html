@@ -56,6 +56,31 @@
     .hero-mini { display: none; }
     .hero-right { display: flex; flex-direction: column; gap: 20px; }
 
+    /* ── SECȚIUNI NOI (dec 2026): cu ce vin, prima ședință, întrebări ── */
+    #cu-ce-vin { padding: var(--gap) 0; background: var(--sand); border-top: 1px solid var(--stone); }
+    .situatii-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 960px; margin: 44px auto 0; }
+    .situatie { background: var(--white); border: 1px solid var(--stone); border-radius: 6px; padding: 26px 28px; }
+    .situatie h3 { font-family: var(--serif); font-size: 1.35rem; font-weight: 500; color: var(--ink); margin: 0 0 10px; }
+    .situatie p { font-size: .95rem; font-weight: 300; color: var(--warm); line-height: 1.75; margin: 0; }
+    .situatie a { display: inline-block; margin-top: 12px; font-size: .85rem; font-weight: 500; color: var(--terra); text-decoration: none; }
+    .situatie a:hover { text-decoration: underline; }
+    .situatii-nota { text-align: center; margin: 30px auto 0; max-width: 560px; font-size: .9rem; color: var(--muted); line-height: 1.7; }
+    #prima-sedinta { padding: var(--gap) 0; background: var(--parch); border-top: 1px solid var(--stone); }
+    .pasi { list-style: none; counter-reset: pas; max-width: 720px; margin: 44px auto 0; padding: 0; display: flex; flex-direction: column; gap: 26px; }
+    .pasi li { counter-increment: pas; position: relative; padding-left: 58px; }
+    .pasi li::before { content: counter(pas); position: absolute; left: 0; top: 0; width: 38px; height: 38px; border-radius: 50%; border: 1.5px solid var(--bark); color: var(--terra); font-family: var(--serif); font-size: 1.15rem; display: flex; align-items: center; justify-content: center; }
+    .pasi h3 { font-family: var(--serif); font-size: 1.3rem; font-weight: 500; color: var(--ink); margin: 4px 0 6px; }
+    .pasi p { font-size: .97rem; font-weight: 300; color: var(--warm); line-height: 1.8; margin: 0; }
+    #intrebari { padding: var(--gap) 0; background: var(--white); border-top: 1px solid var(--stone); }
+    #intrebari .faq-item summary { cursor: pointer; padding: 18px 20px; font-size: .95rem; font-weight: 500; color: var(--ink); line-height: 1.45; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+    #intrebari .faq-item summary::-webkit-details-marker { display: none; }
+    #intrebari .faq-item summary::after { content: '+'; color: var(--terra); font-weight: 600; flex-shrink: 0; }
+    #intrebari .faq-item[open] summary::after { content: '−'; }
+    #intrebari .faq-item summary:hover { color: var(--terra); }
+    #intrebari .faq-item p { margin: 0; padding: 0 20px 18px; font-size: .92rem; font-weight: 300; color: var(--warm); line-height: 1.82; }
+    #intrebari .faq-item p a { color: var(--terra); text-decoration: underline; }
+    @media (max-width: 760px) { .situatii-grid { grid-template-columns: 1fr; } }
+
     /* ── HOME INTRO CARDS ─────────────────────────────── */
     #intro { padding: var(--gap) 0; background: var(--parch); border-top: 1px solid var(--stone); }
     .intro-label { text-align: center; margin-bottom: 56px; }
@@ -148,6 +173,18 @@ function closeMenu() {
       "url": "https://edivlaston.ro/despre",
       "sameAs": ["https://www.facebook.com/edi.vlaston.psihoterapeut", "https://www.instagram.com/edivlaston.terapeut", "https://hilio.com/ro/a/psihoterapeut-eduard-vlaston", "https://maps.google.com/?cid=5454259869718871138"]
     }
+  }
+  </script>
+  <!-- Schema FAQPage (aceleași 3 întrebări ca secțiunea Întrebări frecvente) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type": "Question", "name": "De unde știu dacă am nevoie de terapie?", "acceptedAnswer": {"@type": "Answer", "text": "Nu există un prag anume. Mulți oameni vin după ce au încercat o vreme să se descurce singuri și simt că se învârt în cerc: același gând, aceeași ceartă, aceeași oboseală. Prima ședință e și un loc în care afli dacă terapia ți se potrivește acum."}},
+      {"@type": "Question", "name": "Cât costă o ședință?", "acceptedAnswer": {"@type": "Answer", "text": "O ședință individuală costă 280 de lei și durează 50 de minute. O ședință de cuplu costă 390 de lei și durează 80 de minute. Există și pachete de 5 și de 10 ședințe. Detaliile sunt pe pagina Prețuri."}},
+      {"@type": "Question", "name": "Pot face terapia online?", "acceptedAnswer": {"@type": "Answer", "text": "Da. Ședințele online au aceeași durată și același preț ca cele de la cabinet. Ai nevoie doar de un loc liniștit, în care să poți vorbi deschis."}}
+    ]
   }
   </script>
 <script>/* sursa vizitei -> campurile ascunse din formularul contact */(function(){var K='edi_sursa';try{var ss=window.sessionStorage;if(!ss.getItem(K)){var q=new URLSearchParams(location.search),v;if(q.get('gclid'))v='google-ads gclid';else if(q.get('gbraid'))v='google-ads gbraid';else if(q.get('wbraid'))v='google-ads wbraid';else if(q.get('utm_source')||q.get('utm_medium')||q.get('utm_campaign'))v='utm: '+[q.get('utm_source')||'-',q.get('utm_medium')||'-',q.get('utm_campaign')||'-'].join(' / ');else v=document.referrer||'direct';ss.setItem(K,String(v).slice(0,300));}}catch(e){}document.addEventListener('submit',function(e){try{var f=e.target;if(!f||f.getAttribute('name')!=='contact')return;var s=f.querySelector('input[name=sursa]'),p=f.querySelector('input[name=pagina]');if(p)p.value=location.pathname;if(s)s.value=window.sessionStorage.getItem(K)||'';}catch(e){}},true);})();</script>
@@ -269,6 +306,68 @@ function closeMenu() {
   </div>
 </section>
 
+<!-- ── CU CE VIN OAMENII ─────────────────────────────── -->
+<section id="cu-ce-vin">
+  <div class="container">
+    <div style="max-width:720px;margin:0 auto;text-align:center">
+      <div class="sec-label" style="justify-content:center">Cu ce vin oamenii</div>
+      <h2 style="text-align:center">Dacă ești într-una din aceste situații, <em>ai ajuns unde trebuie.</em></h2>
+    </div>
+    <div class="situatii-grid">
+      <div class="situatie">
+        <h3>Depresie</h3>
+        <p>Te trezești obosit, iar lucrurile care îți plăceau au devenit corvezi. Nimic nu te mai bucură.</p>
+      </div>
+      <div class="situatie">
+        <h3>Anxietate și atacuri de panică</h3>
+        <p>Inima o ia la goană fără motiv, gândurile se învârt seara în cap, iar uneori corpul reacționează înaintea ta. Poate ai fost deja la medic și analizele au ieșit bune.</p>
+        <a href="/atacuri-de-panica">Despre atacurile de panică →</a>
+      </div>
+      <div class="situatie">
+        <h3>Burnout</h3>
+        <p>Mergi înainte din inerție. Munca îți ia tot, iar în weekend nu mai ai din ce să te încarci. Ai senzația că funcționezi, dar nu mai trăiești.</p>
+      </div>
+      <div class="situatie">
+        <h3>Relația de cuplu</h3>
+        <p>Aceleași certuri, tăceri lungi, o înșelare, gelozie sau gândul la despărțire. Poți veni singur sau împreună cu partenerul.</p>
+        <a href="/terapie-cuplu">Despre terapia de cuplu →</a>
+      </div>
+      <div class="situatie">
+        <h3>Relații care se termină la fel</h3>
+        <p>Relațiile tale se încheie mereu după același scenariu și nu înțelegi de ce. Sau te-ai despărțit și vrei să nu repeți tiparul.</p>
+      </div>
+      <div class="situatie">
+        <h3>Dependențe</h3>
+        <p>Jocurile de noroc, alcoolul sau telefonul au luat mai mult loc decât ai vrea. Sau trăiești lângă cineva care nu se mai poate opri.</p>
+      </div>
+    </div>
+    <p class="situatii-nota">Nu trebuie să știi exact ce ai. Ajunge să simți că vrei să vorbești cu cineva.</p>
+  </div>
+</section>
+
+<!-- ── PRIMA ȘEDINȚĂ ─────────────────────────────────── -->
+<section id="prima-sedinta">
+  <div class="container">
+    <div style="max-width:720px;margin:0 auto;text-align:center">
+      <div class="sec-label" style="justify-content:center">Prima ședință</div>
+      <h2 style="text-align:center">Cum arată <em>prima ședință</em></h2>
+    </div>
+    <ol class="pasi">
+      <li><h3>Alegi o oră.</h3><p>Programarea se face online, direct pe site, sau pe WhatsApp. Primești confirmarea și, dacă vii la cabinet, indicațiile de acces.</p></li>
+      <li><h3>50 de minute, la cabinet sau online.</h3><p>Cabinetul e pe strada Maxim Gorki 22, Sector 1 (Primăverii). Online ne vedem pe video. O ședință de cuplu durează 80 de minute.</p></li>
+      <li><h3>Vorbești despre ce te-a adus aici.</h3><p>Începi de unde vrei, în ritmul tău. Eu ascult și pun întrebări, ca să înțelegem împreună ce se întâmplă.</p></li>
+      <li><h3>La final, hotărăști tu.</h3><p>Vorbim despre cum ar putea arăta lucrul împreună: cât de des ne vedem și ce vrei să se schimbe. Dacă simți că are sens, stabilim următoarea întâlnire.</p></li>
+    </ol>
+    <div style="text-align:center;margin-top:40px">
+      <button type="button" onclick="openCal()" class="btn btn-primary" data-cal>
+        Rezervă o primă ședință
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <p style="margin-top:16px;font-size:.88rem"><a href="/preturi" style="color:var(--terra);text-decoration:underline">Prețuri și pachete</a></p>
+    </div>
+  </div>
+</section>
+
 <!-- ── RECENZII GOOGLE ───────────────────────────────── -->
 <section style="padding:var(--gap) 0;background:var(--sand);border-top:1px solid var(--stone)">
   <div class="container">
@@ -320,6 +419,20 @@ function closeMenu() {
       <div class="sec-label" style="justify-content:center">Ce se schimbă</div>
       <h2 style="text-align:center">Nu devii altcineva.<br><em>Devii mai aproape de tine.</em></h2>
       <p style="font-size:1.02rem;font-weight:300;color:var(--warm);line-height:1.85;margin-top:28px">Oamenii pleacă de aici mai blânzi cu ei înșiși. Cu încrederea că pot trece peste, chiar când nu știu cum. Mai atenți la ce simt — și văzând emoțiile ca aliați, nu ca dușmani.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── ÎNTREBĂRI FRECVENTE ───────────────────────────── -->
+<section id="intrebari">
+  <div class="container">
+    <div style="max-width:720px;margin:0 auto 40px;text-align:center">
+      <h2 style="text-align:center">Întrebări frecvente</h2>
+    </div>
+    <div class="faq-list" style="max-width:760px;margin:0 auto">
+      <details class="faq-item"><summary>De unde știu dacă am nevoie de terapie?</summary><p>Nu există un prag anume. Mulți oameni vin după ce au încercat o vreme să se descurce singuri și simt că se învârt în cerc: același gând, aceeași ceartă, aceeași oboseală. Prima ședință e și un loc în care afli dacă terapia ți se potrivește acum.</p></details>
+      <details class="faq-item"><summary>Cât costă o ședință?</summary><p>O ședință individuală costă 280 de lei și durează 50 de minute. O ședință de cuplu costă 390 de lei și durează 80 de minute. Există și pachete de 5 și de 10 ședințe. Detaliile sunt pe pagina <a href="/preturi">Prețuri</a>.</p></details>
+      <details class="faq-item"><summary>Pot face terapia online?</summary><p>Da. Ședințele online au aceeași durată și același preț ca cele de la cabinet. Ai nevoie doar de un loc liniștit, în care să poți vorbi deschis.</p></details>
     </div>
   </div>
 </section>
