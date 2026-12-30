@@ -373,3 +373,22 @@ footer { padding: 44px 0; background: var(--ink); }
 [style*="background:var(--ink)"] .btn-primary:hover,
 [style*="background:var(--deep)"] .btn-primary:hover,
 .pret-card.featured .btn-primary:hover { background: #568672 !important; }
+
+/* v64 — submeniul „Cu ce vin oamenii” (conținut: gen-meniu.py) */
+.nav-drop { position: relative; }
+.nav-drop-btn { font-family: var(--sans); font-size: .72rem; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); background: none; border: 0; padding: 8px 0; cursor: pointer; white-space: nowrap; transition: color .2s; }
+.nav-drop-btn::after { content: ''; display: inline-block; width: 5px; height: 5px; margin-left: 7px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-3px) rotate(45deg); }
+.nav-drop:hover .nav-drop-btn, .nav-drop:focus-within .nav-drop-btn, .nav-drop-btn.active { color: var(--terra); }
+.nav-drop-list { position: absolute; top: 100%; left: -20px; min-width: 230px; padding: 10px 0; background: var(--white); border: 1px solid var(--stone); border-radius: 6px; box-shadow: 0 14px 34px rgba(60,40,20,.12); visibility: hidden; opacity: 0; transition: opacity .15s, visibility .15s; }
+.nav-drop:hover .nav-drop-list, .nav-drop:focus-within .nav-drop-list { visibility: visible; opacity: 1; }
+.nav-links .nav-drop-list a { display: block; padding: 10px 20px; font-size: .9rem; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--ink); }
+.nav-links .nav-drop-list a:hover, .nav-links .nav-drop-list a.active { color: var(--terra); background: var(--sand); }
+.nav-drop-list a:last-child { border-top: 1px solid var(--stone); margin-top: 6px; padding-top: 14px !important; }
+.mob-drop { text-align: center; }
+.mob-drop summary { font-size: 1.4rem; font-family: var(--serif); color: var(--ink); letter-spacing: .02em; cursor: pointer; list-style: none; }
+.mob-drop summary::-webkit-details-marker { display: none; }
+.mob-drop summary::after { content: '+'; color: var(--terra); margin-left: 10px; }
+.mob-drop[open] summary::after { content: '−'; }
+.mobile-menu .mob-drop a { display: block; padding: 11px 0; font-family: var(--sans); font-size: 1rem; color: var(--warm); }
+.mobile-menu .mob-drop a.active { color: var(--terra); }
+@media(max-width:1380px){ .nav-drop-btn { font-size: .66rem; letter-spacing: .06em; } }

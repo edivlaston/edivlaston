@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"></noscript>
-  <link rel="stylesheet" href="style.css?v=63">
+  <link rel="stylesheet" href="style.css?v=64">
   <style>
     /* ── SERIAL INTRO ───────────────────────────────── */
     .ndc-intro{max-width:680px;margin:0 auto 8px}
@@ -146,6 +146,18 @@ function closeMenu(){const m=document.getElementById('mobile-menu'),b=document.g
     <a href="/barbati">Pentru Ei</a>
     <a href="/femei">Pentru Ele</a>
     <a href="/terapie-cuplu">Terapie de cuplu</a>
+    <!-- MENIU-SITUATII -->
+    <div class="nav-drop">
+      <button type="button" class="nav-drop-btn">Cu ce vin oamenii</button>
+      <div class="nav-drop-list">
+        <a href="/depresie">Depresie</a>
+        <a href="/ghid-anxietate">Anxietate</a>
+        <a href="/atacuri-de-panica">Atacuri de panică</a>
+        <a href="/blog/burnout-la-locul-de-munca">Burnout</a>
+        <a href="/#cu-ce-vin">Toate situațiile</a>
+      </div>
+    </div>
+    <!-- /MENIU-SITUATII -->
     <a href="/despre">Despre</a>
     <a href="/blog">Blog</a>
     <a href="/note-din-cabinet" class="active">Note din Cabinet</a>
@@ -165,6 +177,16 @@ function closeMenu(){const m=document.getElementById('mobile-menu'),b=document.g
   <a href="/barbati" onclick="closeMenu()">Pentru Ei</a>
   <a href="/femei" onclick="closeMenu()">Pentru Ele</a>
   <a href="/terapie-cuplu" onclick="closeMenu()">Terapie de cuplu</a>
+  <!-- MENIU-SITUATII-M -->
+  <details class="mob-drop">
+    <summary>Cu ce vin oamenii</summary>
+      <a href="/depresie" onclick="closeMenu()">Depresie</a>
+      <a href="/ghid-anxietate" onclick="closeMenu()">Anxietate</a>
+      <a href="/atacuri-de-panica" onclick="closeMenu()">Atacuri de panică</a>
+      <a href="/blog/burnout-la-locul-de-munca" onclick="closeMenu()">Burnout</a>
+      <a href="/#cu-ce-vin" onclick="closeMenu()">Toate situațiile</a>
+  </details>
+  <!-- /MENIU-SITUATII-M -->
   <a href="/despre" onclick="closeMenu()">Despre</a>
   <a href="/blog" onclick="closeMenu()">Blog</a>
   <a href="/note-din-cabinet" class="active" onclick="closeMenu()">Note din Cabinet</a>

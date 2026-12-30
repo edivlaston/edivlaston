@@ -82,6 +82,18 @@ NAV = '''<nav id="nav">
     <a href="/barbati">Pentru Ei</a>
     <a href="/femei">Pentru Ele</a>
     <a href="/terapie-cuplu">Terapie de cuplu</a>
+    <!-- MENIU-SITUATII -->
+    <div class="nav-drop">
+      <button type="button" class="nav-drop-btn">Cu ce vin oamenii</button>
+      <div class="nav-drop-list">
+        <a href="/depresie">Depresie</a>
+        <a href="/ghid-anxietate">Anxietate</a>
+        <a href="/atacuri-de-panica">Atacuri de panică</a>
+        <a href="/blog/burnout-la-locul-de-munca">Burnout</a>
+        <a href="/#cu-ce-vin">Toate situațiile</a>
+      </div>
+    </div>
+    <!-- /MENIU-SITUATII -->
     <a href="/despre">Despre</a>
     <a href="/blog" class="active">Blog</a>
     <a href="/note-din-cabinet">Note din Cabinet</a>
@@ -100,6 +112,16 @@ NAV = '''<nav id="nav">
   <a href="/barbati" onclick="closeMenu()">Pentru Ei</a>
   <a href="/femei" onclick="closeMenu()">Pentru Ele</a>
   <a href="/terapie-cuplu" onclick="closeMenu()">Terapie de cuplu</a>
+  <!-- MENIU-SITUATII-M -->
+  <details class="mob-drop">
+    <summary>Cu ce vin oamenii</summary>
+      <a href="/depresie" onclick="closeMenu()">Depresie</a>
+      <a href="/ghid-anxietate" onclick="closeMenu()">Anxietate</a>
+      <a href="/atacuri-de-panica" onclick="closeMenu()">Atacuri de panică</a>
+      <a href="/blog/burnout-la-locul-de-munca" onclick="closeMenu()">Burnout</a>
+      <a href="/#cu-ce-vin" onclick="closeMenu()">Toate situațiile</a>
+  </details>
+  <!-- /MENIU-SITUATII-M -->
   <a href="/despre" onclick="closeMenu()">Despre</a>
   <a href="/blog" onclick="closeMenu()">Blog</a>
   <a href="/note-din-cabinet" onclick="closeMenu()">Note din Cabinet</a>
@@ -214,7 +236,7 @@ PAGE = '''<!DOCTYPE html>
   <meta name="google-site-verification" content="z14BQ7ieyIuxJ1hAWddXO5ljOwfq92d7fcFSMoB_gn0">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css?v=63">
+  <link rel="stylesheet" href="/style.css?v=64">
   <!-- Schema Article + Person -->
   <script type="application/ld+json">
   {{
