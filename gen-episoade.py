@@ -72,7 +72,7 @@ NAV = '''<nav id="nav">
     <a href="/despre">Despre</a>
     <a href="/blog">Blog</a>
     <a href="/note-din-cabinet" class="active">Note din Cabinet</a>
-    <a href="/intrebari-frecvente">Întrebări Frecvente</a>
+    <a href="/intrebari-frecvente">Întrebări</a>
     <a href="/preturi">Prețuri</a>
     <a href="/contact">Contact</a>
     <a href="/en" class="nav-lang" hreflang="en" lang="en" title="English">EN</a>

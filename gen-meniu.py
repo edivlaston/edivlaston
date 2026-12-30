@@ -36,7 +36,7 @@ for f in sorted(glob.glob("*.html") + glob.glob("blog/*.html") + glob.glob("nc/*
     if 'class="nav-links"' not in s:
         continue
     cale = "/" + f.replace("\\", "/")[:-5] if f.endswith(".html") else ""
-    s = re.sub(r"[ \t]*<!-- MENIU-SITUATII(-M)? -->.*?<!-- /MENIU-SITUATII\1 -->\r?\n", "", s, flags=re.S) \
+    s = re.sub(r"[ \t]*<!-- MENIU-SITUATII((?:-M)?) -->.*?<!-- /MENIU-SITUATII\1 -->\r?\n", "", s, flags=re.S) \
         if "MENIU-SITUATII" in s else s
     s, a = re.subn(r'([ \t]*<a href="/terapie-cuplu"(?: class="active")?>Terapie de cuplu</a>\r?\n)',
                    lambda m: m[1] + bloc(cale, False), s, count=1)
