@@ -87,7 +87,7 @@ NAV = '''<nav id="nav">
       <button type="button" class="nav-drop-btn">Cu ce vin oamenii</button>
       <div class="nav-drop-list">
         <a href="/depresie">Depresie</a>
-        <a href="/ghid-anxietate">Anxietate</a>
+        <a href="/anxietate">Anxietate</a>
         <a href="/atacuri-de-panica">Atacuri de panică</a>
         <a href="/blog/burnout-la-locul-de-munca">Burnout</a>
         <a href="/#cu-ce-vin">Toate situațiile</a>
@@ -116,7 +116,7 @@ NAV = '''<nav id="nav">
   <details class="mob-drop">
     <summary>Cu ce vin oamenii</summary>
       <a href="/depresie" onclick="closeMenu()">Depresie</a>
-      <a href="/ghid-anxietate" onclick="closeMenu()">Anxietate</a>
+      <a href="/anxietate" onclick="closeMenu()">Anxietate</a>
       <a href="/atacuri-de-panica" onclick="closeMenu()">Atacuri de panică</a>
       <a href="/blog/burnout-la-locul-de-munca" onclick="closeMenu()">Burnout</a>
       <a href="/#cu-ce-vin" onclick="closeMenu()">Toate situațiile</a>

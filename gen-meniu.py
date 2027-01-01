@@ -2,7 +2,7 @@
 """Submeniul „Cu ce vin oamenii” — o singură listă pentru tot site-ul.
 
 Pagină nouă: adaugi un rând în SITUATII, rulezi `py -X utf8 gen-meniu.py`,
-apoi gen-articole.py și gen-episoade.py. Scriptul actualizează toate paginile
+apoi gen-articole.py și gen-episoade.py, apoi din nou gen-meniu.py. Scriptul actualizează toate paginile
 și șabloanele din generatoare. În listă intră doar pagini deja publicate.
 """
 import glob, re
@@ -10,7 +10,7 @@ import glob, re
 ETICHETA = "Cu ce vin oamenii"
 SITUATII = [
     ("/depresie", "Depresie"),
-    ("/ghid-anxietate", "Anxietate"),
+    ("/anxietate", "Anxietate"),
     ("/atacuri-de-panica", "Atacuri de panică"),
     ("/blog/burnout-la-locul-de-munca", "Burnout"),
     ("/#cu-ce-vin", "Toate situațiile"),
