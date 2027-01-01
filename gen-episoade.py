@@ -64,7 +64,7 @@ NAV = '''<nav id="nav">
         <a href="/depresie">Depresie</a>
         <a href="/anxietate">Anxietate</a>
         <a href="/atacuri-de-panica">Atacuri de panică</a>
-        <a href="/blog/burnout-la-locul-de-munca">Burnout</a>
+        <a href="/burnout">Burnout</a>
         <a href="/#cu-ce-vin">Toate situațiile</a>
       </div>
     </div>
@@ -93,7 +93,7 @@ NAV = '''<nav id="nav">
       <a href="/depresie" onclick="closeMenu()">Depresie</a>
       <a href="/anxietate" onclick="closeMenu()">Anxietate</a>
       <a href="/atacuri-de-panica" onclick="closeMenu()">Atacuri de panică</a>
-      <a href="/blog/burnout-la-locul-de-munca" onclick="closeMenu()">Burnout</a>
+      <a href="/burnout" onclick="closeMenu()">Burnout</a>
       <a href="/#cu-ce-vin" onclick="closeMenu()">Toate situațiile</a>
   </details>
   <!-- /MENIU-SITUATII-M -->
@@ -465,6 +465,7 @@ pagini = [
     ("/atacuri-de-panica", "monthly", "0.9", "2026-11-26"),
     ("/depresie", "monthly", "0.9", "2026-12-30"),
     ("/anxietate", "monthly", "0.9", "2027-01-01"),
+    ("/burnout", "monthly", "0.9", "2027-01-01"),
     ("/ghid-anxietate", "monthly", "0.7", "2026-11-02"),
     ("/terapie-online-romani-strainatate.html", "monthly", "0.7", "2026-11-04"),
     ("/en", "monthly", "0.8", "2026-11-23"),

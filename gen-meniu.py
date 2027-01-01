@@ -12,7 +12,7 @@ SITUATII = [
     ("/depresie", "Depresie"),
     ("/anxietate", "Anxietate"),
     ("/atacuri-de-panica", "Atacuri de panică"),
-    ("/blog/burnout-la-locul-de-munca", "Burnout"),
+    ("/burnout", "Burnout"),
     ("/#cu-ce-vin", "Toate situațiile"),
 ]
 
